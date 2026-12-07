@@ -1,8 +1,8 @@
 # Quantum One-Liner Sprint
 
-[![make.fun](https://make.fun/badge/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![make.fun](https://make.fun/badge/submissions/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
-[![make.fun](https://make.fun/badge/prize/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![make.fun · u-adzinsyariif-quantum-one-liner-sprint-fbe18676](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/yicheng3101-hash/quantum-one-liner/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/yicheng3101-hash/quantum-one-liner/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
 
 Entry for the [Quantum One-Liner Sprint](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676) bounty on make.fun: exactly one line of at most 280 characters — something a quantum computer would say.
 
